@@ -33,7 +33,7 @@
 | `type` | 의미 | 개수 |
 |--------|------|------|
 | `exception` | DICT 약어 대신 flightway 약어를 쓰는 단어. `dictAbbr` 에 DICT 원래 약어를 둔다 | 6 |
-| `project` | DICT 에 없어 프로젝트에서 정의한 항공·운임 단어 | 21 |
+| `project` | DICT 에 없어 프로젝트에서 정의한 항공·운임 단어 | 34 |
 | `aviation` | 항공 표준 — IATA·ICAO 에서 쓰는 예약·발권·운항 약어 (예: PNR, ETKT, RBD, SSR) | 63 |
 | `standard` | core-data `V2__dictionary.sql` 의 DICT 테이블에서 가져온 공통 표준 단어. 프로젝트와 무관한 분야(부동산, 행정구역, 의료, 차량 등)는 제외 | 701 |
 
